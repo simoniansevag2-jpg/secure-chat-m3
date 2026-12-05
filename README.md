@@ -1,6 +1,6 @@
 # Secure Chat: Milestone 3 Starter Code (Web)
 
-KH4021SCN Introduction to Programming. Upgrade of the Stage 2 starter to a full
+KH4021SCN Introduction to Programming. Upgrade of the milestone 2 starter to a full
 secure web app: PostgreSQL database, hashed passwords, login sessions,
 Role-Based Access Control (RBAC) and a one-time key per chat session.
 
@@ -35,8 +35,3 @@ integration with your socket engine, and your unit tests.
 Search the project for `TODO` to find every task. Until a TODO function is
 written, the endpoints that use it answer **501 Not Implemented**.
 
-## Bring your Stage 2 code
-
-Copy your finished versions of `utils/passwordStrength.js`, `js/login.js`,
-`js/signup.js`, your HTML/CSS design, and your password-strength endpoint into
-this project, then upgrade them as described in the comments.
